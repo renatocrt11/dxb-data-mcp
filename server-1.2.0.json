@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "io.dxbdata/dxb-data",
+  "description": "Official Dubai real estate data: live prices and rental yields by area, from the DLD.",
+  "version": "1.2.0",
+  "websiteUrl": "https://dxbdata.io",
+  "repository": {
+    "url": "https://github.com/renatocrt11/dxb-data-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    { "type": "streamable-http", "url": "https://dxbdata.io/mcp" }
+  ]
+}
